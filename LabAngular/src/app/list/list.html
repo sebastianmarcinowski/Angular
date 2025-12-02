@@ -1,0 +1,11 @@
+<h2>To do list:</h2>
+<input type="text" [(ngModel)]="val" (keyup.enter)="addItem()" placeholder="Dodaj zadanie">
+<button (click)="addItem()">Dodaj</button>
+<ul>
+  @for (item of items; track item) {
+    <li>
+      {{item}}
+      <button (click)="removeItem($index)">X</button>
+    </li>
+  }
+</ul>
