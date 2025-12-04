@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="14af4b01-1073-4f6b-b7bf-1598b2eb21ba" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/ApkiAngular.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask2agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/.vscode/extensions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/.vscode/launch.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/.vscode/tasks.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/angular.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/public/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/app.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/app.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/app.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/app.routes.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/app.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/app.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/list/list.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/list/list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/list/list.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/list/list.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/random.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/random.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/random/random.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/random/random.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/random/random.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/app/random/random.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/src/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/tsconfig.app.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabAngular/tsconfig.spec.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sebastianmarcinowski&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sebastianmarcinowski/Angular.git&quot;,
+    &quot;accountId&quot;: &quot;95435dcd-bd50-4a4e-a009-0c65835ac37b&quot;
+  }
+}</component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="$PROJECT_DIR$/../Apki2-laby/php-8.4.13-nts-Win32-vs17-x64/php.exe" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="36Fh6waa6SAU5bGCQlYeS3KSM5q" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "A",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "node",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\Users\\smh2k\\Desktop\\ApkiAngular\\LabAngular\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-PS-252.26199.163" />
+        <option value="bundled-php-predefined-a98d8de5180a-f0a8ef430dfa-com.jetbrains.php.sharedIndexes-PS-252.26199.163" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="14af4b01-1073-4f6b-b7bf-1598b2eb21ba" name="Changes" comment="" />
+      <created>1764608054231</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764608054231</updated>
+      <workItem from="1764608055268" duration="5862000" />
+      <workItem from="1764714273820" duration="1846000" />
+      <workItem from="1764716196016" duration="50000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

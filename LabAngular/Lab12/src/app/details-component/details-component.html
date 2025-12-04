@@ -1,0 +1,15 @@
+<h3>
+  {{ person?.firstName && person?.familyName ? (person.firstName + ' ' + person.familyName) : 'Osoba nie znaleziona.' }}
+</h3>
+<p>
+  <strong>Wiek:</strong> {{ person?.age ?? 'brak' }}
+</p>
+<div>
+  <strong>Adres:</strong>
+  <ul>
+    <li>Miasto: {{ person?.address?.city ?? 'brak' }}</li>
+    <li>Ulica: {{ person?.address?.street ?? 'brak' }}</li>
+    <li>Kod pocztowy: {{ person?.address?.postalCode ?? 'brak' }}</li>
+  </ul>
+</div>
+<button routerLink="">Powrót na stronę główną</button>

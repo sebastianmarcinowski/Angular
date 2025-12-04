@@ -1,0 +1,10 @@
+<h3>Lista elementów</h3>
+<ul>
+  @for (item of items; track item; let i = $index) {
+    <li>
+      <a [routerLink]="['details', i]">{{ item.firstName }}  {{ item.familyName}}</a>
+      <button (click)="delete(i)">Usuń</button>
+    </li>
+  }
+</ul>
+<button type="button" [routerLink]="['add']">Dodaj nowy element</button>
