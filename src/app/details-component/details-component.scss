@@ -1,0 +1,14 @@
+/* File: `frontend/src/app/details-component/details-component.scss` */
+.details-card {
+  /* use global .card via markup */
+  display: grid;
+  gap: 12px;
+}
+.details-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.details-title { font-size: 1.2rem; font-weight: 700; }
+.details-body { display: grid; gap: 8px; }
+.details-row { display:flex; gap: 8px; color: var(--muted); }

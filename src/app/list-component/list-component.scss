@@ -1,0 +1,39 @@
+/* Language: scss
+   File: `frontend/src/app/list-component/list-component.scss` */
+h1 { font-size: 1.4rem; margin: 0 0 12px 0; color: #0b1220; }
+ul.person-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ul.person-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: linear-gradient(0deg, rgba(255,255,255,1), rgba(255,255,255,1));
+  margin-bottom: 10px;
+  border: 1px solid rgba(15,23,42,.04);
+}
+.person-info { flex: 1; font-weight: 600; color: #06142b; }
+.person-meta { color: var(--muted); font-size: .9rem; }
+
+/* Actions inside list */
+.list-actions { display: flex; gap: 8px; align-items: center; }
+.list-actions button {
+  padding: 6px 10px;
+  font-size: .9rem;
+  border-radius: 6px;
+}
+.list-actions button:first-child { background: rgba(16,185,129,.08); color: var(--accent); border: 1px solid rgba(16,185,129,.12); }
+.list-actions button:last-child { background: rgba(220,38,38,.08); color: var(--danger); border: 1px solid rgba(220,38,38,.12); }
+
+/* Empty state */
+.person-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+}
+

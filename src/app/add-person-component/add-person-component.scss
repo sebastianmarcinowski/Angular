@@ -1,0 +1,32 @@
+/* Language: scss
+   File: `frontend/src/app/add-person-component/add-person-component.scss` */
+.add-card {
+  /* use the global .card via markup instead of @extend */
+}
+.form-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr;
+}
+.form-row { display: flex; flex-direction: column; gap: 6px; }
+label { font-size: .85rem; color: var(--muted); }
+input[type="text"], input[type="email"], select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(15,23,42,.06);
+  background: #fff;
+  font-size: .95rem;
+}
+.form-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+.btn-save { /* rely on .btn .btn-primary in markup */ }
+.btn-cancel { /* rely on .btn .btn-muted in markup */ }
+
+/* Make the form single column on small screens */
+@media (max-width: 640px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
