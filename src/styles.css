@@ -212,3 +212,6 @@ h2{ font-size: 1.15rem; color: #12263a; }
 }
 
 /* end of styles.css */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

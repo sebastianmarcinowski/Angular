@@ -4,6 +4,9 @@ import {Person} from '../person';
 import {RouterLink, RouterModule} from '@angular/router';
 import {Subscription} from 'rxjs';
 import {CommonModule} from '@angular/common';
+import {MatListModule} from '@angular/material/list';
+import {MatButtonModule} from '@angular/material/button';
+import {MatIconModule} from '@angular/material/icon';
 
 @Component({
   selector: 'app-list-component',
@@ -11,16 +14,20 @@ import {CommonModule} from '@angular/common';
   imports: [
     CommonModule,
     RouterModule,
-    RouterLink
+    RouterLink,
+    MatListModule,
+    MatButtonModule,
+    MatIconModule
   ],
   templateUrl: './list-component.html',
   styleUrls: ['./list-component.scss'],
 })
-export class ListComponent implements OnInit{
+export class ListComponent implements OnInit {
   private subscription?: Subscription;
   public personService = inject(PersonService);
   persons: Person[] = [];
   private cdRef = inject(ChangeDetectorRef);
+
   async ngOnInit(): Promise<void> {
     this.personService.getPersons().subscribe(persons => {
       this.persons = persons;

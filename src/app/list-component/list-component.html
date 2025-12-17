@@ -1,16 +1,22 @@
 <h1>Lista osób</h1>
-<ul class="person-list">
-  <li *ngFor="let person of persons; trackBy: trackById">
-    <div class="person-info">
+<mat-list *ngIf="persons.length > 0">
+  <mat-list-item *ngFor="let person of persons; trackBy: trackById">
+    <div matLine>
       {{ person.firstName }} {{ person.familyName }}
-      <div class="person-meta">wiek: {{ person.age }}</div>
+      <span class="person-meta">wiek: {{ person.age }}</span>
     </div>
-    <div class="list-actions">
-      <button class="btn" [routerLink]="['/details', person.id]" type="button">Szczegóły</button>
-      <button class="btn btn-muted" type="button" (click)="person.id !== undefined && removePerson(person.id)">Usuń</button>
+    <div class="list-actions" matLine>
+      <button mat-raised-button color="primary" [routerLink]="['/details', person.id]" type="button">
+        <mat-icon>info</mat-icon> Szczegóły
+      </button>
+      <button mat-raised-button color="warn" type="button" (click)="person.id !== undefined && removePerson(person.id)">
+        <mat-icon>delete</mat-icon> Usuń
+      </button>
     </div>
-  </li>
-</ul>
+  </mat-list-item>
+</mat-list>
 <div *ngIf="persons.length === 0" class="person-empty">Nie ma żadnych osób na liście</div>
 
-<button class="nav-link" aria-current="page" [routerLink]="['/add']" type="button">Add</button>
+<button mat-stroked-button color="accent" [routerLink]="['/add']" type="button">
+  <mat-icon>person_add</mat-icon> Dodaj
+</button>

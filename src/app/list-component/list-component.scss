@@ -37,3 +37,16 @@ ul.person-list li {
   color: var(--muted);
 }
 
+mat-list-item {
+  min-width: 420px;
+  height: auto !important;
+  padding: 16px 24px;
+}
+
+.person-info, [matLine]:first-child {
+  flex: 2;
+  font-weight: 600;
+  color: #06142b;
+  font-size: 1.1rem;
+  padding-right: 16px;
+}
